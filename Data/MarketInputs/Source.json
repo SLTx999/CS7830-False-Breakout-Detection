@@ -1,0 +1,14 @@
+{
+  "price_subset_rows": 1605723,
+  "price_subset_scope": "All raw rows read by the study. SPY and historical membership-window tickers, 2015-10-01 through 2025-12-31 inclusive.",
+  "release": "https://github.com/Johnbrick123/sp500-data/releases/tag/data",
+  "release_updated_utc": "2026-12-05T04:25:23Z",
+  "sha256": {
+    "adjustment_anomalies.csv": "84abd873eb510a24107f44106f9b8645a8ffa54946d6f15b125815a3972fc7ad",
+    "membership_intervals.parquet": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+    "no_trade_days.csv": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+    "prices.parquet": "d366fc6ed83a9d7679194b6754cdb439488d6f5b8dae2678c02ba37c47c8734c",
+    "renames.csv": "e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0"
+  },
+  "upstream_price_sha256": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e"
+}

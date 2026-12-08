@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="189" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 189" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="189"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-189)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="504" height="189" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="18" y="169" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,338) scale(1,-1)">Two 2025 classification errors</text>
+			<text x="18" y="155" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,310) scale(1,-1)">Adjusted close (% from original resistance)</text>
+			<text x="41" y="132" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,264) scale(1,-1)">False alert  PLTR  2025-04-15</text>
+			<rect x="44" y="44" width="188" height="74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="138.0" y="44" width="94.0" height="74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<path d="M 44,54.571429 L 232,54.571429 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="21.662" y="52.57142857142857" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,105) scale(1,-1)">-20%</text>
+			<path d="M 44,75.714286 L 232,75.714286 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="21.662" y="73.71428571428572" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,147) scale(1,-1)">-10%</text>
+			<path d="M 44 96.857143 L 232 96.857143 " style="stroke: rgb(36%,40%,44%); stroke-linecap: butt; stroke-width: 0.85; fill: none; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="27.884999999999998" y="94.85714285714286" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,189) scale(1,-1)">0%</text>
+			<path d="M 44,118 L 232,118 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="23.993000000000002" y="116.0" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,232) scale(1,-1)">10%</text>
+			<text x="40.444" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">-5</text>
+			<path d="M 138,44 L 138,118 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="135.776" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">0</text>
+			<text x="227.44" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">+5</text>
+			<path d="M 44 51.952534 L 62.8 83.590369 L 81.6 76.224708 L 100.4 76.138574 L 119.2 84.904126 L 138 97.352501 L 156.8 85.097951 L 175.6 87.402408 L 194.4 80.984396 L 213.2 87.854683 L 232 102.564447 " style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1.4; fill: none; fill-rule: evenodd;"/>
+			<circle cx="138.0" cy="97.3525007270346" r="2.5" style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="232.0" cy="102.56444699639616" r="2.5" style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,28%,36%); fill-rule: evenodd;"/>
+			<text x="102.428" y="13" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,26) scale(1,-1)">Logistic score 0.669</text>
+			<text x="285" y="132" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,264) scale(1,-1)">Miss  LW  2025-04-03</text>
+			<rect x="288" y="44" width="188" height="74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="382.0" y="44" width="94.0" height="74" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<path d="M 288,54.571429 L 476,54.571429 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="265.662" y="52.57142857142857" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,105) scale(1,-1)">-20%</text>
+			<path d="M 288,75.714286 L 476,75.714286 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="265.662" y="73.71428571428572" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,147) scale(1,-1)">-10%</text>
+			<path d="M 288 96.857143 L 476 96.857143 " style="stroke: rgb(36%,40%,44%); stroke-linecap: butt; stroke-width: 0.85; fill: none; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<text x="271.885" y="94.85714285714286" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,189) scale(1,-1)">0%</text>
+			<path d="M 288,118 L 476,118 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="267.993" y="116.0" style="font-family: Helvetica; font-size: 7px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,232) scale(1,-1)">10%</text>
+			<text x="284.444" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">-5</text>
+			<path d="M 382,44 L 382,118 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="379.776" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">0</text>
+			<text x="471.44" y="29" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,58) scale(1,-1)">+5</text>
+			<path d="M 288 93.498687 L 306.8 93.923307 L 325.6 91.182499 L 344.4 91.22111 L 363.2 94.463762 L 382 115.386575 L 400.8 113.186205 L 419.6 103.689874 L 438.4 88.017055 L 457.2 98.748681 L 476 93.537283 " style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1.4; fill: none; fill-rule: evenodd;"/>
+			<circle cx="382.0" cy="115.38657453630744" r="2.5" style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="476.0" cy="93.53728346414267" r="2.5" style="stroke: rgb(19%,28%,36%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,28%,36%); fill-rule: evenodd;"/>
+			<text x="346.428" y="13" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,26) scale(1,-1)">Logistic score 0.040</text>
+		</g>
+	</g>
+</svg>

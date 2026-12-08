@@ -1,0 +1,14 @@
+{
+  "cutoff_metric_records_checked": 12,
+  "events": {
+    "test": 4108,
+    "validation": 8809
+  },
+  "models": [
+    "logistic",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "paired_month_resamples_checked": 998,
+  "score_rows_checked": 38751
+}

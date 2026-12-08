@@ -1,0 +1,102 @@
+{
+  "by_partition": {
+    "test": {
+      "cooldown_dropped": 1614,
+      "cooldown_retained": 4143,
+      "eligible_crossovers": 5757,
+      "events": 4108,
+      "first_event": "2025-01-02",
+      "first_session": "2025-01-02",
+      "incomplete_outcome_dropped": 4,
+      "last_event": "2025-12-23",
+      "last_outcome": "2025-12-31",
+      "last_session": "2025-12-31",
+      "lookback_ready_member_sessions": 123104,
+      "max_daily_members": 504,
+      "membership_sessions": 125752,
+      "min_daily_members": 503,
+      "min_daily_usable": 502,
+      "partition_boundary_dropped": 31,
+      "positive": 1495,
+      "priced_member_sessions": 125744,
+      "sessions": 250,
+      "tickers": 503,
+      "usable_member_sessions": 125744
+    },
+    "train": {
+      "cooldown_dropped": 11413,
+      "cooldown_retained": 29538,
+      "eligible_crossovers": 40951,
+      "events": 29514,
+      "first_event": "2016-01-04",
+      "first_session": "2016-01-04",
+      "incomplete_outcome_dropped": 15,
+      "last_event": "2022-12-21",
+      "last_outcome": "2022-12-29",
+      "last_session": "2022-12-30",
+      "lookback_ready_member_sessions": 788876,
+      "max_daily_members": 508,
+      "membership_sessions": 889444,
+      "min_daily_members": 503,
+      "min_daily_usable": 502,
+      "partition_boundary_dropped": 9,
+      "positive": 10558,
+      "priced_member_sessions": 889370,
+      "sessions": 1762,
+      "tickers": 530,
+      "usable_member_sessions": 889162
+    },
+    "validation": {
+      "cooldown_dropped": 3391,
+      "cooldown_retained": 8822,
+      "eligible_crossovers": 12213,
+      "events": 8809,
+      "first_event": "2023-01-03",
+      "first_session": "2023-01-03",
+      "incomplete_outcome_dropped": 7,
+      "last_event": "2024-12-23",
+      "last_outcome": "2024-12-31",
+      "last_session": "2024-12-31",
+      "lookback_ready_member_sessions": 243031,
+      "max_daily_members": 505,
+      "membership_sessions": 252514,
+      "min_daily_members": 503,
+      "min_daily_usable": 502,
+      "partition_boundary_dropped": 6,
+      "positive": 3086,
+      "priced_member_sessions": 252503,
+      "sessions": 502,
+      "tickers": 507,
+      "usable_member_sessions": 252501
+    }
+  },
+  "event_price_sources": {
+    "test": {
+      "yahoo": 4108
+    },
+    "train": {
+      "yahoo": 29514
+    },
+    "validation": {
+      "yahoo": 8809
+    }
+  },
+  "nontrading_rows_listed": 3020,
+  "prices_loaded": 1605723,
+  "retained_ticker_labels": 576,
+  "source": {
+    "price_subset_rows": 1605723,
+    "price_subset_scope": "All raw rows read by the study. SPY and historical membership-window tickers, 2015-10-01 through 2025-12-31 inclusive.",
+    "release": "https://github.com/Johnbrick123/sp500-data/releases/tag/data",
+    "release_updated_utc": "2026-12-05T04:25:23Z",
+    "sha256": {
+      "adjustment_anomalies.csv": "84abd873eb510a24107f44106f9b8645a8ffa54946d6f15b125815a3972fc7ad",
+      "membership_intervals.parquet": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade_days.csv": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "prices.parquet": "d366fc6ed83a9d7679194b6754cdb439488d6f5b8dae2678c02ba37c47c8734c",
+      "renames.csv": "e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0"
+    },
+    "upstream_price_sha256": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e"
+  },
+  "study_membership_labels": 708
+}

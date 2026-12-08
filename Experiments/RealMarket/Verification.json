@@ -1,0 +1,10 @@
+{
+  "error_case_figure_paths_verified": 2,
+  "event_manifest_sha256": "0adcf60195241b1748d9f2c8f5ead493313f515912256f5d729a0c7f42b425ae",
+  "events_with_membership_and_horizon_checked": 42431,
+  "month_bootstrap_draws_reproduced": 499,
+  "probabilities_reconstructed": 51668,
+  "raw_price_windows_independently_checked": 74,
+  "result_files_checked": 6,
+  "result_manifest_sha256": "7af3132ded7714369f1e2a6d5e688028374487a837342204a0a7ed0632d15bd9"
+}

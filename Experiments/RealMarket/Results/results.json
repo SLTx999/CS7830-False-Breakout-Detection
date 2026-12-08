@@ -1,0 +1,378 @@
+{
+  "audit": {
+    "by_partition": {
+      "test": {
+        "cooldown_dropped": 1614,
+        "cooldown_retained": 4143,
+        "eligible_crossovers": 5757,
+        "events": 4108,
+        "first_event": "2025-01-02",
+        "first_session": "2025-01-02",
+        "incomplete_outcome_dropped": 4,
+        "last_event": "2025-12-23",
+        "last_outcome": "2025-12-31",
+        "last_session": "2025-12-31",
+        "lookback_ready_member_sessions": 123104,
+        "max_daily_members": 504,
+        "membership_sessions": 125752,
+        "min_daily_members": 503,
+        "min_daily_usable": 502,
+        "partition_boundary_dropped": 31,
+        "positive": 1495,
+        "priced_member_sessions": 125744,
+        "sessions": 250,
+        "tickers": 503,
+        "usable_member_sessions": 125744
+      },
+      "train": {
+        "cooldown_dropped": 11413,
+        "cooldown_retained": 29538,
+        "eligible_crossovers": 40951,
+        "events": 29514,
+        "first_event": "2016-01-04",
+        "first_session": "2016-01-04",
+        "incomplete_outcome_dropped": 15,
+        "last_event": "2022-12-21",
+        "last_outcome": "2022-12-29",
+        "last_session": "2022-12-30",
+        "lookback_ready_member_sessions": 788876,
+        "max_daily_members": 508,
+        "membership_sessions": 889444,
+        "min_daily_members": 503,
+        "min_daily_usable": 502,
+        "partition_boundary_dropped": 9,
+        "positive": 10558,
+        "priced_member_sessions": 889370,
+        "sessions": 1762,
+        "tickers": 530,
+        "usable_member_sessions": 889162
+      },
+      "validation": {
+        "cooldown_dropped": 3391,
+        "cooldown_retained": 8822,
+        "eligible_crossovers": 12213,
+        "events": 8809,
+        "first_event": "2023-01-03",
+        "first_session": "2023-01-03",
+        "incomplete_outcome_dropped": 7,
+        "last_event": "2024-12-23",
+        "last_outcome": "2024-12-31",
+        "last_session": "2024-12-31",
+        "lookback_ready_member_sessions": 243031,
+        "max_daily_members": 505,
+        "membership_sessions": 252514,
+        "min_daily_members": 503,
+        "min_daily_usable": 502,
+        "partition_boundary_dropped": 6,
+        "positive": 3086,
+        "priced_member_sessions": 252503,
+        "sessions": 502,
+        "tickers": 507,
+        "usable_member_sessions": 252501
+      }
+    },
+    "event_price_sources": {
+      "test": {
+        "yahoo": 4108
+      },
+      "train": {
+        "yahoo": 29514
+      },
+      "validation": {
+        "yahoo": 8809
+      }
+    },
+    "nontrading_rows_listed": 3020,
+    "prices_loaded": 1605723,
+    "retained_ticker_labels": 576,
+    "source": {
+      "price_subset_rows": 1605723,
+      "price_subset_scope": "All raw rows read by the study. SPY and historical membership-window tickers, 2015-10-01 through 2025-12-31 inclusive.",
+      "release": "https://github.com/Johnbrick123/sp500-data/releases/tag/data",
+      "release_updated_utc": "2026-12-05T04:25:23Z",
+      "sha256": {
+        "adjustment_anomalies.csv": "84abd873eb510a24107f44106f9b8645a8ffa54946d6f15b125815a3972fc7ad",
+        "membership_intervals.parquet": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+        "no_trade_days.csv": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+        "prices.parquet": "d366fc6ed83a9d7679194b6754cdb439488d6f5b8dae2678c02ba37c47c8734c",
+        "renames.csv": "e571766f6f362e38d61d7c24d16e5d99db3776b7faea1b94d0c7b0e202d327a0"
+      },
+      "upstream_price_sha256": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e"
+    },
+    "study_membership_labels": 708
+  },
+  "cases": {
+    "false_negative": {
+      "breakout_close": 56.604437391680214,
+      "contributions": {
+        "atr_pct": 0.1296847180228961,
+        "breakout_pct": -2.4769213595738724,
+        "gap_pct": -0.3686062302351144,
+        "spy_5d_pct": -0.09905347208495466,
+        "trend_20d_pct": 0.04727615227109896,
+        "volume_ratio": 0.20489576465028372
+      },
+      "event_date": "2025-04-03",
+      "event_id": "LW/2025-04-03",
+      "is_false": 1,
+      "outcome_close": 51.22620827230698,
+      "outcome_date": "2025-04-10",
+      "price_source": "yahoo",
+      "resistance": 52.04339563095794,
+      "rule": 0.35,
+      "score": 0.039878737074034026,
+      "ticker": "LW"
+    },
+    "false_positive": {
+      "breakout_close": 98.4000015258789,
+      "contributions": {
+        "atr_pct": 0.9081246509210144,
+        "breakout_pct": 0.26984465707321204,
+        "gap_pct": -0.007113718481662689,
+        "spy_5d_pct": 0.10518225252908815,
+        "trend_20d_pct": 0.06136984468798085,
+        "volume_ratio": -0.01377007085287427
+      },
+      "event_date": "2025-04-15",
+      "event_id": "PLTR/2025-04-15",
+      "is_false": 0,
+      "outcome_close": 100.81999969482422,
+      "outcome_date": "2025-04-23",
+      "price_source": "yahoo",
+      "resistance": 98.16999816894531,
+      "rule": 0.35,
+      "score": 0.6693276571112361,
+      "ticker": "PLTR"
+    }
+  },
+  "test": {
+    "budget": {
+      "alerts": 564,
+      "average_precision": 0.42624010232382825,
+      "confusion": {
+        "fn": 1256,
+        "fp": 325,
+        "tn": 2288,
+        "tp": 239
+      },
+      "f1": 0.2321515298688684,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.4237588652482269,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.15986622073578596,
+      "roc_auc": 0.6090389319161845,
+      "threshold": 0.422582648110723
+    },
+    "logistic": {
+      "alerts": 3335,
+      "average_precision": 0.42624010232382825,
+      "confusion": {
+        "fn": 141,
+        "fp": 1981,
+        "tn": 632,
+        "tp": 1354
+      },
+      "f1": 0.5606625258799172,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.4059970014992504,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.905685618729097,
+      "roc_auc": 0.6090389319161845,
+      "threshold": 0.2977203682495519
+    },
+    "no_spy": {
+      "alerts": 3327,
+      "average_precision": 0.4278581909054592,
+      "confusion": {
+        "fn": 142,
+        "fp": 1974,
+        "tn": 639,
+        "tp": 1353
+      },
+      "f1": 0.5611779344670261,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.4066726780883679,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.9050167224080268,
+      "roc_auc": 0.611663575613059,
+      "threshold": 0.30095877624203066
+    },
+    "prevalence": {
+      "alerts": 0,
+      "average_precision": 0.3639240506329114,
+      "confusion": {
+        "fn": 1495,
+        "fp": 0,
+        "tn": 2613,
+        "tp": 0
+      },
+      "f1": 0.0,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.0,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.0,
+      "roc_auc": 0.5,
+      "threshold": 0.5
+    },
+    "rule": {
+      "alerts": 484,
+      "average_precision": 0.37653584970090703,
+      "confusion": {
+        "fn": 1277,
+        "fp": 266,
+        "tn": 2347,
+        "tp": 218
+      },
+      "f1": 0.2203132895401718,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.45041322314049587,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.14581939799331103,
+      "roc_auc": 0.5220103495898435,
+      "threshold": 0.5
+    }
+  },
+  "test_ap_gain_month_bootstrap": {
+    "draws": 499,
+    "lower": -0.0018742136779213295,
+    "months": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "seed": 783120,
+    "upper": 0.08277114063708367
+  },
+  "test_feature_medians": {
+    "atr_pct": {
+      "0": 2.3045780848604087,
+      "1": 2.15985269031403
+    },
+    "breakout_pct": {
+      "0": 0.8759384743767695,
+      "1": 0.5439886456520826
+    },
+    "gap_pct": {
+      "0": 0.4735759551157681,
+      "1": 0.28982637060777083
+    },
+    "spy_5d_pct": {
+      "0": 0.9786416193549474,
+      "1": 0.865500042152556
+    },
+    "trend_20d_pct": {
+      "0": 7.403860739137036,
+      "1": 6.160040070391526
+    },
+    "volume_ratio": {
+      "0": 1.1259390190013256,
+      "1": 1.0451880398437379
+    }
+  },
+  "validation": {
+    "budget": {
+      "alerts": 826,
+      "average_precision": 0.4306284360523779,
+      "confusion": {
+        "fn": 2708,
+        "fp": 448,
+        "tn": 5275,
+        "tp": 378
+      },
+      "f1": 0.19325153374233128,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.4576271186440678,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.12248865845755022,
+      "roc_auc": 0.6165975451920591,
+      "threshold": 0.422582648110723
+    },
+    "logistic": {
+      "alerts": 7251,
+      "average_precision": 0.4306284360523779,
+      "confusion": {
+        "fn": 253,
+        "fp": 4418,
+        "tn": 1305,
+        "tp": 2833
+      },
+      "f1": 0.5481280835832446,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.39070473038201625,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.9180168502916397,
+      "roc_auc": 0.6165975451920591,
+      "threshold": 0.2977203682495519
+    },
+    "no_spy": {
+      "alerts": 7198,
+      "average_precision": 0.4320746397306231,
+      "confusion": {
+        "fn": 265,
+        "fp": 4377,
+        "tn": 1346,
+        "tp": 2821
+      },
+      "f1": 0.5486192143134967,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.391914420672409,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.9141283214517174,
+      "roc_auc": 0.6179528341767463,
+      "threshold": 0.30095877624203066
+    },
+    "prevalence": {
+      "alerts": 0,
+      "average_precision": 0.35032353275059597,
+      "confusion": {
+        "fn": 3086,
+        "fp": 0,
+        "tn": 5723,
+        "tp": 0
+      },
+      "f1": 0.0,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.0,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.0,
+      "roc_auc": 0.5,
+      "threshold": 0.5
+    },
+    "rule": {
+      "alerts": 826,
+      "average_precision": 0.3567721955150397,
+      "confusion": {
+        "fn": 2748,
+        "fp": 488,
+        "tn": 5235,
+        "tp": 338
+      },
+      "f1": 0.17280163599182005,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.4092009685230024,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.10952689565780946,
+      "roc_auc": 0.5121284661759256,
+      "threshold": 0.5
+    }
+  }
+}

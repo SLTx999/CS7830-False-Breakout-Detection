@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="504" height="160" preserveAspectRatio="xMinYMin meet" viewBox="0 0 504 160" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="504" height="160"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-160)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="504" height="160" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="18" y="137" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,274) scale(1,-1)">Failure rate by breakout distance</text>
+			<text x="18" y="122" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,244) scale(1,-1)">2025 events grouped by quartiles defined on training data</text>
+			<rect x="58" y="36" width="415" height="70" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 58,36 L 473,36 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="40.1625" y="33.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,66) scale(1,-1)">0%</text>
+			<path d="M 58,50 L 473,50 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="35.9925" y="47.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,94) scale(1,-1)">10%</text>
+			<path d="M 58,64 L 473,64 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="35.9925" y="61.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,122) scale(1,-1)">20%</text>
+			<path d="M 58,78 L 473,78 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="35.9925" y="75.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,150) scale(1,-1)">30%</text>
+			<path d="M 58,92 L 473,92 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="35.9925" y="89.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,178) scale(1,-1)">40%</text>
+			<path d="M 58,106 L 473,106 Z" style="stroke: rgb(85%,88%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="35.9925" y="103.0" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,206) scale(1,-1)">50%</text>
+			<rect x="86" y="36" width="56" height="65.75280898876404" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,36%,48%); fill-rule: evenodd;"/>
+			<text x="102.66" y="106.75280898876404" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,213) scale(1,-1)">47.0%</text>
+			<text x="95.208" y="21" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,42) scale(1,-1)">Q1  n=890</text>
+			<rect x="189" y="36" width="56" height="60.470829068577274" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,36%,48%); fill-rule: evenodd;"/>
+			<text x="205.66" y="101.47082906857727" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,202) scale(1,-1)">43.2%</text>
+			<text x="198.208" y="21" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,42) scale(1,-1)">Q2  n=977</text>
+			<rect x="292" y="36" width="56" height="53.247269116186686" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,36%,48%); fill-rule: evenodd;"/>
+			<text x="308.66" y="94.24726911618669" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,188) scale(1,-1)">38.0%</text>
+			<text x="297.872" y="21" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,42) scale(1,-1)">Q3  n=1,007</text>
+			<rect x="395" y="36" width="56" height="30.858995137763372" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,36%,48%); fill-rule: evenodd;"/>
+			<text x="411.66" y="71.85899513776337" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(13%,19%,25%); stroke:none;" transform="translate(0,143) scale(1,-1)">22.0%</text>
+			<text x="400.872" y="21" style="font-family: Helvetica; font-size: 8px;fill: rgb(36%,40%,44%); stroke:none;" transform="translate(0,42) scale(1,-1)">Q4  n=1,234</text>
+		</g>
+	</g>
+</svg>

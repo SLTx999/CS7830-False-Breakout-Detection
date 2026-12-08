@@ -1,0 +1,126 @@
+{
+  "distance_benchmark": {
+    "max_distance_pct": 0.0996038737035132,
+    "test_boosting": {
+      "alerts": 424,
+      "average_precision": 0.44766672204873226,
+      "confusion": {
+        "fn": 1298,
+        "fp": 227,
+        "tn": 2386,
+        "tp": 197
+      },
+      "f1": 0.20531526836894215,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.46462264150943394,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.13177257525083613,
+      "roc_auc": 0.6237555469372971,
+      "threshold": 0.42521734807340034
+    },
+    "test_distance": {
+      "alerts": 336,
+      "average_precision": 0.4528722459823862,
+      "confusion": {
+        "fn": 1331,
+        "fp": 172,
+        "tn": 2441,
+        "tp": 164
+      },
+      "f1": 0.1791370835608957,
+      "n": 4108,
+      "positive": 1495,
+      "precision": 0.4880952380952381,
+      "prevalence": 0.3639240506329114,
+      "recall": 0.1096989966555184,
+      "roc_auc": 0.6255082959271049,
+      "threshold": -0.0996038737035132
+    },
+    "test_distance_minus_boosting_ap": {
+      "difference": 0.005205523933653922,
+      "draws": 499,
+      "lower": -0.024675595490113462,
+      "months": [
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "seed": 783120,
+      "upper": 0.03263661899169558
+    },
+    "validation": {
+      "alerts": 826,
+      "average_precision": 0.4258013776717356,
+      "confusion": {
+        "fn": 2705,
+        "fp": 445,
+        "tn": 5278,
+        "tp": 381
+      },
+      "f1": 0.19478527607361965,
+      "n": 8809,
+      "positive": 3086,
+      "precision": 0.4612590799031477,
+      "prevalence": 0.35032353275059597,
+      "recall": 0.12346079066753078,
+      "roc_auc": 0.613571897638991,
+      "threshold": -0.0996038737035132
+    },
+    "validation_alert_cap": 826
+  },
+  "outcome_sensitivity": {
+    "any_close_failures": 2366,
+    "boosting_tighter_under_any_close": {
+      "alerts": 424,
+      "average_precision": 0.7053479590063216,
+      "confusion": {
+        "fn": 2058,
+        "fp": 116,
+        "tn": 1626,
+        "tp": 308
+      },
+      "f1": 0.22078853046594982,
+      "n": 4108,
+      "positive": 2366,
+      "precision": 0.7264150943396226,
+      "prevalence": 0.5759493670886076,
+      "recall": 0.1301775147928994,
+      "roc_auc": 0.6927559436059835,
+      "threshold": 0.42521734807340034
+    },
+    "cases": {
+      "LW/2025-04-03": {
+        "any_close": 1,
+        "day_five": 1,
+        "sessions_below_resistance": [
+          3,
+          5
+        ]
+      },
+      "PLTR/2025-04-15": {
+        "any_close": 1,
+        "day_five": 0,
+        "sessions_below_resistance": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "day_five_failures": 1495,
+    "dipped_then_recovered": 871,
+    "events": 4108,
+    "horizon_sessions": 5
+  }
+}

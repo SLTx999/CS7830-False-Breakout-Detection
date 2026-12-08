@@ -1,0 +1,2 @@
+ticker,date,prev_close,dividend,factor,action
+ACAS-201701,2009-08-10,3.08,1.07,3.22,distribution recorded but price did not fall - ignored (already in the price)
